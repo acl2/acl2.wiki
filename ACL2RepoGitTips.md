@@ -80,7 +80,7 @@ git config --global user.name "First M Last"
 
   * How do I make it so I don't have to enter your password every time?
 
-http://ithaca.arpinum.org/2010/10/14/fun-with-netrc.html
+  http://ithaca.arpinum.org/2010/10/14/fun-with-netrc.html
 
   Here's an example ~/.netrc file https://gist.github.com/technoweenie/1072829
 
