@@ -10,9 +10,10 @@ Also, the target audience for this topic is the ACL2 community.  We predict the 
 
 The killer features for us that motivated the switch to git are:
 
-  # Being able to easily copy changes from one checkout of a repository into another.  No more use of mv, diff and patch, etc.
-  # Being able to save changes to a branch of a local repository, abandon the project for a good while by checking out the master branch again (leaving the changes out of the way in the modified branch), and then being able to easily pickup where we left off many weeks later.  This saves disk space and also feels better from the perspective of keeping things tidy.
-  # Being able to easily review committed changes using `gitk`, without having to commit them to the shared repo.
+  * Being able to easily copy changes from one checkout of a repository into another.  No more use of mv, diff and patch, etc.
+
+  * Being able to save changes to a branch of a local repository, abandon the project for a good while by checking out the master branch again (leaving the changes out of the way in the modified branch), and then being able to easily pickup where we left off many weeks later.  This saves disk space and also feels better from the perspective of keeping things tidy.
+  * Being able to easily review committed changes using `gitk`, without having to commit them to the shared repo.
 
 #Introductory Links
 
@@ -27,29 +28,29 @@ First you need to decide whether you'd like the repository maintainers (people l
 
 ##Via direct pushing
 
-  # Obtain permission to push directly by emailing your request for permission to Jared, Sol, or David (only need to do this once).
-  # On your local machine `git clone https://github.com/acl2/acl2 <your-local-repo-name>`
-  # `cd <your-local-repo-name>`
-  # Create a "feature branch" that will contain your changes: `git checkout -b <your-feature-branch-name>`
-  # Make your changes.  Commit them locally to your feature branch using `git commit` (you'll also either need the `-a` flag or `git add`)
-  # Checkout the master branch and pull in the latest changes from the community repository: `git checkout master; git pull`
-  # Merge your feature-branch changes into master: `git merge <your-feature-branch-name>`
-  # Push your changes back to the community repository (if git asks you, we think `simple` pushing is good to use): `git push origin` 
-  # Type your username and password.  The github two-factor authentication and corresponding access tokens is pretty great -- please look into it if your password is even remotely weak.
+  * Obtain permission to push directly by emailing your request for permission to Jared, Sol, or David (only need to do this once).
+  * On your local machine `git clone https://github.com/acl2/acl2 <your-local-repo-name>`
+  * `cd <your-local-repo-name>`
+  * Create a "feature branch" that will contain your changes: `git checkout -b <your-feature-branch-name>`
+  * Make your changes.  Commit them locally to your feature branch using `git commit` (you'll also either need the `-a` flag or `git add`)
+  * Checkout the master branch and pull in the latest changes from the community repository: `git checkout master; git pull`
+  * Merge your feature-branch changes into master: `git merge <your-feature-branch-name>`
+  * Push your changes back to the community repository (if git asks you, we think `simple` pushing is good to use): `git push origin` 
+  * Type your username and password.  The github two-factor authentication and corresponding access tokens is pretty great -- please look into it if your password is even remotely weak.
 
 ##Via your personal github repository
 
   This is an elaboration of the "fork and pull" collaborative method, as explained in Section "A quick note on collaborative development models" at https://help.github.com/articles/using-pull-requests .  Please use the shared repository model only if you expect others to contribute to your Change List -- we would prefer to keep the branches inside the community repository to a minimum.  The below instructions are for the "fork and pull" method.
-  # Fork the repository into your personal github account (read through section "Fork an example repository" in https://help.github.com/articles/fork-a-repo .  Once your fork becomes out-dated, you'll want to continue reading that page.)
-  # `git clone https://<your-github-username>/acl2 <your-local-repo-name>`
-  # `cd <your-local-repo-name>`
-  # Create a "feature branch" that will contain your changes: `git checkout -b <your-feature-branch-name>`
-  # Make your changes.  Commit them locally to your feature branch using `git commit` (you'll also either need the `-a` flag or `git add`)
-  # Checkout the master branch and pull in the latest changes from the community repository: `git checkout master; git pull`
-  # Merge your feature-branch changes into master: `git merge <your-feature-branch-name>`
-  # Push your changes back to the community repository (if git asks you, we think `simple` pushing is good to use): `git push origin` 
-  # Type your username and password.  Incidentally, the github two-factor authentication and corresponding access tokens is pretty great.
-  # Create a "pull-request" from your personal github repository (likely the master branch) to the community repository (master branch).  Do this by reading through Section "Sending the pull request" at https://help.github.com/articles/using-pull-requests and performing those actions.  Here is another, shorter, version https://help.github.com/articles/creating-a-pull-request , but I think the second "to" should read "from" in the first item.
+  * Fork the repository into your personal github account (read through section "Fork an example repository" in https://help.github.com/articles/fork-a-repo .  Once your fork becomes out-dated, you'll want to continue reading that page.)
+  * `git clone https://<your-github-username>/acl2 <your-local-repo-name>`
+  * `cd <your-local-repo-name>`
+  * Create a "feature branch" that will contain your changes: `git checkout -b <your-feature-branch-name>`
+  * Make your changes.  Commit them locally to your feature branch using `git commit` (you'll also either need the `-a` flag or `git add`)
+  * Checkout the master branch and pull in the latest changes from the community repository: `git checkout master; git pull`
+  * Merge your feature-branch changes into master: `git merge <your-feature-branch-name>`
+  * Push your changes back to the community repository (if git asks you, we think `simple` pushing is good to use): `git push origin` 
+  * Type your username and password.  Incidentally, the github two-factor authentication and corresponding access tokens is pretty great.
+  * Create a "pull-request" from your personal github repository (likely the master branch) to the community repository (master branch).  Do this by reading through Section "Sending the pull request" at https://help.github.com/articles/using-pull-requests and performing those actions.  Here is another, shorter, version https://help.github.com/articles/creating-a-pull-request , but I think the second "to" should read "from" in the first item.
 
 
 
