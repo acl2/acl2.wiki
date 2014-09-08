@@ -1,5 +1,3 @@
-#Intro to Git for ACL2
-
 #Introduction
 
 This isn't intended to be comprehensive, as there are a LOT of resources out there on the web.  That being said, there are some questions that we've found hard to easily answer.  We partly address those here.  Feel free to improve this topic.
