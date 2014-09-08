@@ -74,7 +74,7 @@ git config --global user.name "First M Last"
 
   Almost always use `git merge`.  Rebasing is for use with `git svn`, which we fortunately no longer have to use, and for other obscure tasks.
 
-  * How do I clone via SSH?
+  * How do I clone via `ssh`?
 
   https://stackoverflow.com/questions/6565357/git-push-requires-username-and-password
 
