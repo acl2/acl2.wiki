@@ -1,6 +1,4 @@
-#summary A Standard Methodology
-
-= Introduction =
+# Introduction
 
 DISCLAIMER: THIS IS A WORK IN PROGRESS AND IS NOT TO BE USED AS A REFERENCE.
 
