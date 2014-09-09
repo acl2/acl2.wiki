@@ -1,6 +1,6 @@
 Welcome to the ACL2 wiki!
 
-Browse through all of the pages on the right.
+Browse through all of the pages on the right -- you may need to "show more pages".
 
 
 ### Editing wiki pages
