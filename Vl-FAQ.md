@@ -1,4 +1,4 @@
-#summary Some FAQ's about VL and hardware verification in ACL2
+Some FAQ's about VL and hardware verification in ACL2
 
 = Introduction =
 
@@ -13,24 +13,24 @@ Questions
 
   At some point GL was configured to use the wrong definition for unsigned-byte-p.  Add the following:
 
-{{{
+```
 (table acl2::structural-decomp-defs 'unsigned-byte-p 'unsigned-byte-p)
-}}}
+```
 
   * What's a "single identifier" in an always block, as in the following fatal warning?
 
-     {{{Expected all left-hand sides to be single identifiers, but found q[6:0] <= d[6:0];}}}
+     ```Expected all left-hand sides to be single identifiers, but found q[6:0] <= d[6:0];```
 
-  The indexes into {{{q}}} and {{{d}}} are throwing off VL.  That can be fixed by making your assignment from q to d, as in:
+  The indexes into `q` and `d` are throwing off VL.  That can be fixed by making your assignment from q to d, as in:
 
-    {{{q <= d}}}
+    ```q <= d```
 
   * How can I use stv-debug to debug one of many calls of stv-run inside a def-gl-thm?
 
 
   There are three key observations to answering this question: (1) use with-local-state so you can call stv-debug, (2) get out of the context of a defthm so that you actually get *the-live-state* for with-local-state, and (3) use top-level so you can actually run the call of with-local-state.  E.g.:
 
-{{{
+```
 (top-level
  (b* ((circuit1-input1 3) ; relevant
       (circuit1-input2 4) ; relevant
@@ -53,7 +53,7 @@ Questions
                      out-alist3)))
       (res (cdr (assoc 'circuit2-final-result out-alist3))))
    res))
-}}}
+```
 
   Note that the above code is pseudo-code derived from code that actually worked, so I (Rager) can imagine that there are typos.
 

@@ -1,7 +1,6 @@
-#labels Phase-Implementation
 A few ideas for ways to improve the books
 
-=== Documentation ===
+#Documentation
 
 There is always more work to be done on documentation.
 
@@ -9,7 +8,7 @@ Many libraries have no documentation at all.  Even a brief page that just says w
 
 Improving the existing documentation by adding examples, links to other materials, clarifying things, etc., would also be valuable.  Note that the ACL2 User's Manual is now (as of late October, 2013) editable by the community as the book system/doc/acl2-doc.lisp.
 
-=== Interoperability ===
+#Interoperability
 
 Sometimes, libraries have name clashes that make them incompatible with one another.  A hard to achieve (but laudable) initial goal might be to simply include all the (non-workshop) books together.
 
@@ -17,7 +16,7 @@ Beyond that, truly integrating libraries to make them play well together might b
 
 A "bookdata" tool may be helpful for finding name conflicts in books.  This tool is included with ACL2 after Version 6.3, starting with acl2-devel svn copies obtained after October 4, 2013.  Dave Greve has begun (in October 2013) investigating the use of this tool to avoid name conflicts, but welcomes help.  See :DOC bookdata.
 
-=== System function guards ===
+#System function guards
 
 It would be nice to have additional ACL2 theorem prover functions brought into logic mode and guard-verified.  Some functions that might be nice:
 

@@ -1,10 +1,9 @@
-#summary Tips and Tricks for using ACL2
 
-= Introduction =
+#Introduction
 
 Random "gotchas" that Rager has discovered while using ACL2 at an intermediate level.  These could be folded into the ACL2 documentation topics TIPS or TIDBITS at some point, but I'm just writing them here for now.
 
-= Tips =
+#Tips
 
   * When you have the desire to trace ACL2's rewriter and look through the output, you probably really want to use :brr and brr commands (see doc topic "brr-commands") like :path.  Also, consider using the brr@ macro (which is documented under topic 'brr@').  Also consider Jared's "why" macro (found in books/centaur/jared-customization.lsp) to help you see what rules are being tried.  Not including the ":go" portion of that macro will cause :brr to break whenever the provided rule is tried.
 
@@ -26,7 +25,7 @@ Random "gotchas" that Rager has discovered while using ACL2 at an intermediate l
 
   * Force the hypotheses of :type-prescription rules.  This is because just using type-prescription reasoning to relieve hyps is often too weak.  But the power of whole proof process is used during forcing.  And in fact, sometimes the forcing round won't actually occur, because a little bit of rewriting occurs (which can rewrite to T) before the clause is saved for forcing.
 
-= Gotchas =
+#Gotchas
 
   * :use hints only add the instance of the theorem being used to the hypotheses of the subgoal you're trying to prove.  They do not tell the prover to actually use to substitute the LHS of the instantiation for the RHS (provided its an equals relation).  The hypothesis will only help rewrite the conclusion of the subgoal if the RHS of the instantiated theorem (what becomes the additional hypothesis) is "less complex" (determined via some implementation-specific heuristics) than the LHS.
 
