@@ -10,7 +10,7 @@ lists.
 
 A short and incomplete "markdown" quick-reference:
 
-https://help.github.com/articles/markdown-basic
+https://help.github.com/articles/markdown-basics
 
 A more detailed overview of markdown:
 
