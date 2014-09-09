@@ -23,4 +23,4 @@ https://code.google.com/p/acl2-books/source/detail?r=1771
 
 For the history of how we arrived at this procedure, see:
 
-See https://github.com/acl2/acl2/issues/33
+https://github.com/acl2/acl2/issues/33
