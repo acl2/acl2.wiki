@@ -1,4 +1,3 @@
-#Convention for Relocating Books
 
   * `svn cp` the old books to the new location
   * Replace the content of the old book with the following:
