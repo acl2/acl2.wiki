@@ -1,3 +1,3 @@
-Welcome to the acl2 wiki!
+Welcome to the ACL22 wiki!
 
-Also, seeing whether this triggers Matt's purity script.
+Browse through all of the pages on the right.
