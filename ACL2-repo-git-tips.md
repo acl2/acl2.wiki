@@ -18,7 +18,7 @@ The killer features for us that motivated the switch to git are:
   * Overview of the basic underlying machinery of git (will help you understand why things work the way they do): http://gitolite.com/gcs.html
   * A very pretty intro to git http://rogerdudler.github.io/git-guide/
   * A stackoverflow into: http://stackoverflow.com/questions/315911/git-for-beginners-the-definitive-practical-guide?rq=1
-  * Please add more links you find particularly helpful
+  * A comprehensive cheat sheet: https://sites.google.com/site/conanyuan/git-cheatsheet
 
 #Best-practices for saving to our ACL2 Community Github Repository
 
