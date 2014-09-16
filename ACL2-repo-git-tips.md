@@ -2,8 +2,6 @@
 
 This isn't intended to be comprehensive, as there are a LOT of resources out there on the web.  That being said, there are some questions that we've found hard to easily answer.  We partly address those here.  Feel free to improve this topic.
 
-Also, the target audience for this topic is the ACL2 community.  We predict the ACL2 System authors will have their own cheat sheets with additional ideas.
-
 ##Motivation
 
 The killer features for us that motivated the switch to git are:
