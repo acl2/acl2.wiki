@@ -2,6 +2,10 @@
 
 This isn't intended to be comprehensive, as there are a LOT of resources out there on the web.  That being said, there are some questions that we've found hard to easily answer.  We partly address those here.  Feel free to improve this topic.
 
+For a quick start guide (possibly all you'll need in order to use git), see the git-quick-start :doc topic:
+
+http://www.cs.utexas.edu/users/moore/acl2/manuals/current/manual/?topic=ACL2____GIT-QUICK-START
+
 ##Motivation
 
 The killer features for us that motivated the switch to git are:
