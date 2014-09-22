@@ -1,11 +1,11 @@
 Some FAQ's about VL and hardware verification in ACL2
 
-= Introduction =
+##Introduction
 
 Some FAQ's from using VL (see :xdoc topic "Vl").  General "authored" by people new to VL.  Anyone should feel free to expand this list, and the VL maintainer(s) will consider bringing these notes into the official documentation as appropriate.
 
 
-= Questions =
+##Questions
 
 Questions
 
