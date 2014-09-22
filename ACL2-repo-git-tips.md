@@ -78,11 +78,11 @@ git config --global user.name "First M Last"
 
   https://stackoverflow.com/questions/6565357/git-push-requires-username-and-password
 
-  * How do I make it so I don't have to enter your password every time?
+  * How do I make it so I don't have to enter your password every time?  You can use either a .netrc file or ssh keys.  For .netrc information see the following two links: http://ithaca.arpinum.org/2010/10/14/fun-with-netrc.html; an example ~/.netrc file: https://gist.github.com/technoweenie/1072829
 
-  http://ithaca.arpinum.org/2010/10/14/fun-with-netrc.html
+  * How do I setup ssh keys?
 
-  Here's an example ~/.netrc file https://gist.github.com/technoweenie/1072829
+  https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys--2
 
   * How do I squash commits?
 
