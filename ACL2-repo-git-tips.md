@@ -100,3 +100,11 @@ git config --global user.name "First M Last"
   * Is there a nice tool built-in to git for displaying diffs between what I've added/committed and my edits?
 
   Yes!  `git difftool` will automatically search for one of 10+ diff tools that work and use it.  For an elaboration see http://stackoverflow.com/questions/255202/how-do-i-view-git-diff-output-with-a-visual-diff-program for more info.
+
+  * Is there a build server that shows the status of the builds for ACL2?
+
+  Defthm Consulting LLC maintains a server at http://leeroy.defthm.com:80.  If you would like read or write access to that build server, please contact David Rager.  It currently checks that ACL2(h) on CCL builds the manual, and that CCL and SBCL build the arithmetic-2 target (on all supported combinations of ACL2... which is all of them for CCL and SBCL).
+
+#For people who commit _a lot_
+
+  * We have a build server that you can use to first make sure that your changes still allow the manual to build.  Then, after the manual is successfully built, your changes will be automatically committed to the repository.  If you are interested in taking advantage of this server, please contact David Rager.
