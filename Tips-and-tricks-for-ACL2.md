@@ -1,4 +1,3 @@
-
 #Introduction
 
 Random "gotchas" that Rager has discovered while using ACL2 at an intermediate level.  These could be folded into the ACL2 documentation topics TIPS or TIDBITS at some point, but I'm just writing them here for now.
@@ -14,8 +13,12 @@ Random "gotchas" that Rager has discovered while using ACL2 at an intermediate l
 
   * When making theory changes in books that you expect to prevent your later books from completing, the following can be helpful.  
 
-  # Make a *copy of all .cert.out* files for reference
-  # When a theorem fails in the later book, examine the appropriate .cert.out file to see why it passed under the original theory.
+  * Make a *copy of all .cert.out* files for reference
+  * When a theorem fails in the later book, examine the appropriate .cert.out file to see why it passed under the original theory.
+
+  * Here's a command to substitute the "$@" that appears in saved_acl2 with a flag that lowers the initial requested heap size in CCL:
+
+    ```perl -i -pe 's/"\$@"/--heap-reserve 158G "\$@"/' saved_acl2```
 
   * Here's some discussion of induction in ACL2
 
