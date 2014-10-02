@@ -1,5 +1,7 @@
 #How to commit code to the books repository
 
+This guide is written for contributors who will probably only commit to the repository a few times a year.  If you find yourself committing more often, you should probably have direct push access, which has a slightly different usage model.
+
 ## (A) Getting started
 
 * Go to https://github.com/acl2/acl2 and click on the `fork` button on the top-right.  Fork the repository into your github space.
