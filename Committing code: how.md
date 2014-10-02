@@ -9,7 +9,7 @@ This guide is written for contributors who will probably only commit to the repo
 * In your working space on your computer, create a `clone` of your github repository and `cd` into it:
 
 ```
-git clone https://<your-github-username>/acl2
+git clone https://github.com/<your-github-username>/acl2
 cd acl2
 ```
 
