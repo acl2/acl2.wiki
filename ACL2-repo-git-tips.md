@@ -26,10 +26,6 @@ The killer features for us that motivated the switch to git are:
   * A stackoverflow into: http://stackoverflow.com/questions/315911/git-for-beginners-the-definitive-practical-guide?rq=1
   * A comprehensive cheat sheet: https://sites.google.com/site/conanyuan/git-cheatsheet
 
-#Best-practices for saving to our ACL2 Community Github Repository
-
-First you need to decide whether you'd like the repository maintainers (people like Jared, David, and Sol) to review your changes (having us review your changes is probably a good idea if you're new to git).  If you're comfortable making changes without our advice, then follow the steps labeled "Via direct pushing" below.  Otherwise, to have us check your work, follow the steps "Via your personal github repository."
-
 #FAQ
 
   * What should I put as my git "user name?"  What about my git email address?
@@ -94,7 +90,12 @@ git config --global user.name "First M Last"
 
 #DEPRECATED
 
-##Via direct pushing
+##Best-practices for saving to our ACL2 Community Github Repository
+
+First you need to decide whether you'd like the repository maintainers (people like Jared, David, and Sol) to review your changes (having us review your changes is probably a good idea if you're new to git).  If you're comfortable making changes without our advice, then follow the steps labeled "Via direct pushing" below.  Otherwise, to have us check your work, follow the steps "Via your personal github repository."
+
+
+###Via direct pushing
 
   * Obtain permission to push directly by emailing your request for permission to Jared, Sol, or David (only need to do this once).
   * On your local machine `git clone https://github.com/acl2/acl2 <your-local-repo-name>`
@@ -106,7 +107,7 @@ git config --global user.name "First M Last"
   * Push your changes back to the community repository (if git asks you, we think `simple` pushing is good to use): `git push origin` 
   * Type your username and password.  The github two-factor authentication and corresponding access tokens is pretty great -- please look into it if your password is even remotely weak.
 
-##Via your personal github repository
+###Via your personal github repository
 
   This is an elaboration of the "fork and pull" collaborative method, as explained in Section "A quick note on collaborative development models" at https://help.github.com/articles/using-pull-requests .  Please use the shared repository model only if you expect others to contribute to your Change List -- we would prefer to keep the branches inside the community repository to a minimum.  The below instructions are for the "fork and pull" method.
   * Fork the repository into your personal github account (read through section "Fork an example repository" in https://help.github.com/articles/fork-a-repo .  Once your fork becomes out-dated, you'll want to continue reading that page.)
