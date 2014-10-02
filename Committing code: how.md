@@ -95,7 +95,7 @@ git push
 
 You now need to create a "pull request", where you request that changes from your github repository be accepted into the Community ACL2 repository.  To achieve this:
 
-* Goto https://github.com/<your-github-username>/acl2
+* Goto `https://github.com/<your-github-username>/acl2`
 * Click the "Compare & pull request" button (you can search for it with your browser).
 * Put some explanation about what's in the changes in the comments section.  It's not that important what you put here, as we tend to reference the commit log messages more than the comments in this step.
 * Click "Create pull request"
