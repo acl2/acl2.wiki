@@ -74,7 +74,7 @@ git config --global user.name "First M Last"
 
   * Is there a build server that shows the status of the builds for ACL2?
 
-  Defthm Consulting LLC maintains a server at http://leeroy.defthm.com.  If you would like read or write access to that build server, please contact David Rager.  It currently checks that ACL2(h) on CCL builds the manual, and that CCL and SBCL build the arithmetic-2 target (on all supported combinations of ACL2... which is all of them for CCL and SBCL).
+  Defthm Consulting LLC maintains a server at http://leeroy.defthm.com.  If you would like read or write access to that build server, please contact David Rager.  It currently checks that ACL2(h) on CCL builds the manual, and that CCL and SBCL build the arithmetic-2 target (on all supported combinations of ACL2).
 
 #For people who commit _a lot_
 
