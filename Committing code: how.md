@@ -102,3 +102,7 @@ You now need to create a "pull request", where you request that changes from you
 
 At this point, the Community ACL2 repository maintainers will be notified, check that things seem to be in order, and then adopt your changes.
 
+
+####Acknowledgements
+
+This guide follows the format (and stole some content) from :doc topic git-quick-start, so we thank the author of that topic for helping us clarify our thoughts.
