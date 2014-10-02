@@ -30,7 +30,7 @@ git remote add upstream https://github.com/acl2/acl2
 
 ###Change and test
 
-* Before beginning your edits, update as in (B) above:
+* Before beginning your edits, update, as in (B) above:
 
 ```
 git fetch --all
