@@ -77,7 +77,7 @@ git merge remotes/upstream/master
 The merge may fail if there have been remote updates, that is updates in the repository on the web. In that case, commit your changes and then try the merge again. You might want to use the `-F` option instead of `-m`; see the next section for more on those options.
 
 ```
-git commit -a -m '<some message, with particularly descriptive first line>'
+git commit -a -m '<some message, with descriptive first line>'
 git merge remotes/upstream/master
 ```
 
