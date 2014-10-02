@@ -68,7 +68,7 @@ Note that the `-j 8` option specifies the use of 8 hardware threads; feel free t
 
 ###Update, and iterate if necessary
 
-* Update again as in (B) above:
+* Update again, as in (B) above:
 ```
 git fetch --all
 git merge remotes/upstream/master
