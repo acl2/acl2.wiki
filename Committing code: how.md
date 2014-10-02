@@ -87,7 +87,7 @@ You can now go on to the next step (Contribute your changes). But ideally: If th
 
 ###Contribute your changes
 
-The following commands will update your github repository on the web. The `-m` ... option is a log message whose first line should be a summary of your changes and other lines may give more details. You are welcome to replace the `-m` ... option by `-F <filename>`, where <filename> is the name of a file that contains your log message.
+The following commands will update your github repository on the web. The `-m ...` option is a log message whose first line should be a summary of your changes and other lines may give more details. You are welcome to replace the `-m` ... option by `-F <filename>`, where <filename> is the name of a file that contains your log message.
 ```
 git commit -a -m '<some message, with descriptive first line>'`
 git push
