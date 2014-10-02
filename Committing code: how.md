@@ -81,7 +81,7 @@ git commit -a -m '<some message, with particularly descriptive first line>'
 git merge remotes/upstream/master
 ```
 
-If the second command (the `git merge...`) prompts you for a message, the empty message should suffice as a reasonable default. (In emacs, if vi tries to come up, just type :q and <RETURN>.
+If the second command (the `git merge...`) prompts you for a message, the empty message should suffice as a reasonable default. (In emacs, if vi tries to come up, just type `:q` and `<RETURN>`.
 
 You can now go on to the next step (Contribute Your Changes). But ideally: If the output indicates that anything has changed, then go back to ``Change and Test'' above. Of course, you can skip the build if no ACL2 sources have changed, and you can skip making book changes if you are still happy with your changes.
 
