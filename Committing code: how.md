@@ -51,6 +51,7 @@ git add file1 file2 ...
 ```
 (time nice make -j 8 regression-fresh) >& make-regression.log
 ```
+Note that the `-j 8` option specifies the use of 8 hardware threads; feel free to omit it or use a more suitable number (especially if your computer has other than 8 hardware threads).
 
 * Look for failures, as indicated by ** in the log.
 ```
@@ -63,7 +64,6 @@ fgrep -a '**' make-regression.log
 (time nice make -j 8 regression) >& make-regression-finish-1.log
 ```
 
-Note that the `-j 8` option specifies the use of 8 hardware threads; feel free to omit it or use a more suitable number (especially if your computer has other than 8 hardware threads).
 
 
 ###Update, and iterate if necessary
