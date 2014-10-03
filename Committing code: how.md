@@ -4,7 +4,7 @@ This guide is written for contributors who will probably only commit to the repo
 
 ## (A) Getting started
 
-* Go to https://github.com/acl2/acl2 and click on the `fork` button on the top-right.  Fork the repository into your github space.
+* Go to https://github.com/acl2/acl2 and click on the `fork` button on the top-right.  Fork the repository into your github space.  This will create a new repository at `https://github.com/<your-github-username>/acl2`.
 
 * In your working space on your computer, create a `clone` of your github repository and `cd` into it:
 
