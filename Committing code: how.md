@@ -37,7 +37,7 @@ git fetch --all
 git merge remotes/upstream/master
 ```
 
-* Build an exectuable.
+* Build an executable.
 ```
 (time nice make LISP=<your-lisp>) >& make.log
 ```
