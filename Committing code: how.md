@@ -97,7 +97,7 @@ You now need to create a "pull request", where you request that changes from you
 
 * Goto `https://github.com/<your-github-username>/acl2`.
 * Click the "Compare & pull request" button (you can search for it with your browser).
-* Put some explanation about what's in the changes in the comments section.  It's not that important what you put here, as we tend to reference the commit log messages more than the comments in this step.
+* Put some explanation about what's in the changes in the comments section.  It's helpful if you quote (possibly abbreviated) versions of your commit log messages here, as that way the descriptions are easily read when clicking on the Community "commits" tab, which goes to `https://github.com/acl2/acl2/commits/master`.
 * Click "Create pull request".
 
 At this point, the Community ACL2 repository maintainers will be notified, check that things seem to be in order, and then adopt your changes.
