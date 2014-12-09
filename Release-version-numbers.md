@@ -2,7 +2,7 @@
 
 Version numbers for the Books Repository that correspond with each
 release of ACL2.  The numbers currently correspond ot commits in the
-googlecode acl2-books repository.  They will correspond to hashes in
+googlecode acl2-books repository.  They will correspond to tags or hashes in
 the github repository, starting with ACL2 version 7.0.
 
 #Details
