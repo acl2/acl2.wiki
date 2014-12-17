@@ -47,3 +47,50 @@ Random "gotchas" that Rager has discovered while using ACL2 at an intermediate l
   Here is some further paraphrased discussion from Davis on the matter:
 
   It doesn't really make sense to worry about term-order when writing the LHS of a rule.  The term-order matters in the subgoal and you have to have general enough rules to match whatever order you happen to encounter.   There isn't a "correct" way to write your rewrite rule that will solve the general problem.  It's the term order of the terms you're *matching* that matters, and you generally don't have any control over that when you're writing the rule.
+
+  * When there are lots of case-splits because we're dealing with an `or` of an `and`, the prover may go out to lunch because of the case-splits.  If possible, consider "controlling" the case-split, by converting the `or` to a `cond` in a lemma.  And then one can :use the lemma in the minimal-theory to prove the original conjecture.  E.g., convert the former to the latter, where the latter ends up being the "lemma".
+
+```
+             (or (and (equal out1 in)
+                      (equal out2 in2)
+                      (equal out3 in3)
+                      (equal out4 in4))
+                 (and (equal out2 in)
+                      (equal out3 in2)
+                      (equal out4 in3)
+                      (equal out5 in4))
+                 (and (equal out3 in)
+                      (equal out4 in2)
+                      (equal out5 in3)
+                      (equal out6 in4))
+                 (and (equal out4 in)
+                      (equal out5 in2)
+                      (equal out6 in3)
+                      (equal out7 in4)))))
+```
+to
+```
+             (cond (;(atom fifo)
+                    (equal (len fifo) 0)
+                    (and (equal out1 in)
+                         (equal out2 in2)
+                         (equal out3 in3)
+                         (equal out4 in4)))
+                   (;(atom (cdr fifo))
+                    (equal (len fifo) 1)
+                    (and (equal out2 in)
+                         (equal out3 in2)
+                         (equal out4 in3)
+                         (equal out5 in4)))
+                   (;(atom (cddr fifo))
+                    (equal (len fifo) 2)
+                    (and (equal out3 in)
+                         (equal out4 in2)
+                         (equal out5 in3)
+                         (equal out6 in4)))
+                   (t ; (atom (cdddr fifo))
+                    (and (equal out4 in)
+                         (equal out5 in2)
+                         (equal out6 in3)
+                         (equal out7 in4))))))
+```
