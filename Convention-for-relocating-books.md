@@ -1,6 +1,6 @@
 
-  * `svn cp` the old books to the new location
-  * Replace the content of the old book with the following:
+  * `git mv` (or `git cp`?) the old books to the new location
+  * Create a new version (or modify the old version?) of the old book[s] with the following:
 
 ```
 (in-package "ACL2")
