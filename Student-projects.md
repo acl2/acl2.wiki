@@ -1,9 +1,9 @@
 Some things we'd like students to do for us, because our time is limited, and they're not bad starter projects:
 
 
+# Undergrad/Masters
 
-
-# Proof Checker GUI via Sidekick
+## Proof Checker GUI via Sidekick
 
 What I want for the proof checker can be explained succinctly, so I'll do so.  Here it is:
 
@@ -15,6 +15,12 @@ I suspect that professionals and students both would use the proof checker more 
 On the other hand, maybe trying to use the proof checker is the wrong idea, and I should just focus on taking advantage of the waterfall. Regardless, I think a GUI for the proof checker would be a great teaching tool for CS313k.
 
 
-# System Function Guards
+## System Function Guards
 
 See https://github.com/acl2/acl2/wiki/Ways-to-contribute
+
+# PhD
+
+## Parallel interaction with the theorem prover
+
+See the conclusion in Rager's dissertation
