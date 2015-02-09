@@ -23,4 +23,4 @@ See https://github.com/acl2/acl2/wiki/Ways-to-contribute
 
 ## Parallel interaction with the theorem prover
 
-See the conclusion in Rager's dissertation
+See the conclusion and future work section in Rager's dissertation: http://www.cs.utexas.edu/users/ragerdl/papers/dissertation/dissertation.pdf
