@@ -25,6 +25,6 @@ See https://github.com/acl2/acl2/issues?q=is%3Aopen+is%3Aissue+label%3AStarter
 
 # PhD
 
-## Parallel interaction with the theorem prover
+## Parallel Interaction with the Theorem Prover
 
 See the conclusion and future work section in Rager's dissertation: http://www.cs.utexas.edu/users/ragerdl/papers/dissertation/dissertation.pdf
