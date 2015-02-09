@@ -19,6 +19,10 @@ On the other hand, maybe trying to use the proof checker is the wrong idea, and 
 
 See https://github.com/acl2/acl2/wiki/Ways-to-contribute
 
+## Github Issues
+
+See https://github.com/acl2/acl2/issues?q=is%3Aopen+is%3Aissue+label%3AStarter
+
 # PhD
 
 ## Parallel interaction with the theorem prover
