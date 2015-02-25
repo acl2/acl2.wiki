@@ -1,6 +1,10 @@
+#DRAFT
+
 #Introduction
 
 Random "gotchas" that Rager has discovered while using ACL2 at an intermediate level.  These could be folded into the ACL2 documentation topics TIPS or TIDBITS at some point, but I'm just writing them here for now.
+
+
 
 #Tips
 
@@ -73,6 +77,15 @@ to
                          (equal out5 in2)
                          (equal out6 in3)
                          (equal out7 in4))))))
+```
+
+   * Avoid :forward-chaining rules, except that "type-like" :forward-chaining rules are probably okay.  For example, the following could be an okay :forward-chaining rule:
+
+```
+(defrule unsigned-5-p-implies-natp
+  (implies (unsigned-5-p x)
+           (natp x))
+  :rule-classes :forward-chaining)
 ```
 
 #Gotchas
