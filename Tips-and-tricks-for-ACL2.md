@@ -108,3 +108,6 @@ to
 
   It doesn't really make sense to worry about term-order when writing the LHS of a rule.  The term-order matters in the subgoal and you have to have general enough rules to match whatever order you happen to encounter.   There isn't a "correct" way to write your rewrite rule that will solve the general problem.  It's the term order of the terms you're *matching* that matters, and you generally (there are a couple exceptions) don't have any control over that when you're writing the rule.
 
+   Rager follow-up:
+
+   Suppose you have a rule for the addition of calls of `bar` and `foo`.  Assuming that the `bar` call is < the `foo` call, the rule should be written with the lhs as `(+ (bar x y) (foo w z))`, not `(+ (foo w z) (bar x y))`.
