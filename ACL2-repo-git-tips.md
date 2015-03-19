@@ -19,6 +19,8 @@ The killer features for us that motivated the switch to git are:
   * Being able to save changes to a branch of a local repository, abandon the project for a good while by checking out the master branch again (leaving the changes out of the way in the modified branch), and then being able to easily pickup where we left off many weeks later.  This saves disk space and also feels better from the perspective of keeping things tidy.
   * Being able to easily review committed changes using `gitk`, without having to commit them to the shared repo.
 
+We combined the ACL2 System and ACL2 books repositories into one so that we didn't have to worry about keeping different revision numbers in sync (svn externals does nothing to guarantee that revisions stay in sync, and git submodules are a mess).  It also provides the illusion that the system and books combine to provide a coherent and usable whole, which is the community's viewpoint on how this technology should be presented.
+
 #Introductory Links
 
   * Overview of the basic underlying machinery of git (will help you understand why things work the way they do): http://gitolite.com/gcs.html
