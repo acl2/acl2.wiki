@@ -1,3 +1,24 @@
+#DEPRECATED
+See :doc topic git-quick-start instead.
+
+http://www.cs.utexas.edu/users/moore/acl2/manuals/current/manual/index.html?topic=ACL2____GIT-QUICK-START
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+---
+
 #How to commit code to the books repository
 
 This guide is written for contributors who will probably only commit to the repository a few times a year.  If you find yourself committing more often, you should probably have direct push access, which has a slightly different usage model.
