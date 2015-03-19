@@ -13,7 +13,7 @@
 
 ##Documenting the Submission
 
-  * We highly recommend that you document your library using the XDOC system.  See XDOC topic "xdoc" at [http://fv.centtech.com/acl2/latest/doc/centaur/frames2.html] for more information.
+  * We highly recommend that you document your library using the XDOC system.  See :DOC topic "xdoc" in the manual.
   * Include your documentation into the manual by including your top-level (or documentation) book from `books/doc/top.lisp`. 
 
 #Licensing
