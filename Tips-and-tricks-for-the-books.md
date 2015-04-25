@@ -22,7 +22,3 @@ The following command can provide that information on some Linux systems.  (Ther
 ```
 ps axww
 ```
-
-##How do I use a proxy to download Quicklisp?
-
-See documentation topic http://www.cs.utexas.edu/users/moore/acl2/manuals/current/manual/index.html?topic=ACL2____BOOKS-CERTIFICATION
