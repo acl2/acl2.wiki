@@ -27,4 +27,8 @@ See https://github.com/acl2/acl2/issues?q=is%3Aopen+is%3Aissue+label%3AStarter
 
 ## Parallel Interaction with the Theorem Prover
 
-See the conclusion and future work section in Rager's dissertation: http://www.cs.utexas.edu/users/ragerdl/papers/dissertation/dissertation.pdf
+* When proving a function, explore the possible theory in parallel.
+* Run accepted proofs in the background to see if there are events that can be disabled for each theorem, speeding up the proof or minimizing its dependence upon runes.
+
+Also see the conclusion and future work section in Rager's dissertation. 
+ http://www.cs.utexas.edu/users/ragerdl/papers/dissertation/dissertation.pdf
