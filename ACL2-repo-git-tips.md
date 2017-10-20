@@ -2,13 +2,9 @@
 
 This isn't intended to be comprehensive, as there are a LOT of resources out there on the web.  That being said, there are some questions that we've found hard to easily answer.  We partly address those here.  Feel free to improve this topic.
 
-For a quick start guide (possibly all you'll need in order to use git), see the git-quick-start :doc topic:
+For a quick start guide (possibly all you'll need in order to use git), and how to contribute, see the git-quick-start :doc topic:
 
 http://www.cs.utexas.edu/users/moore/acl2/manuals/current/manual/?topic=ACL2____GIT-QUICK-START
-
-To contribute to the books, see:
-
-https://github.com/acl2/acl2/wiki/Committing-code:-how
 
 Here's an excellent page on setting up SSH keys to work with github, so you can commit to your fork of ACL2 and then make pull requests:
 
