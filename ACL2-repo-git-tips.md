@@ -10,6 +10,10 @@ To contribute to the books, see:
 
 https://github.com/acl2/acl2/wiki/Committing-code:-how
 
+Here's an excellent page on setting up SSH keys to work with github, so you can commit to your fork of ACL2 and then make pull requests:
+
+https://gist.github.com/developius/c81f021eb5c5916013dc
+
 ##Motivation
 
 The killer features for us that motivated the switch to git are:
