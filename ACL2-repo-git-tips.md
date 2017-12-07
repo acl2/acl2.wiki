@@ -1,4 +1,4 @@
-#Introduction
+# Introduction
 
 This isn't intended to be comprehensive, as there are a LOT of resources out there on the web.  That being said, there are some questions that we've found hard to easily answer.  We partly address those here.  Feel free to improve this topic.
 
@@ -10,7 +10,7 @@ Here's an excellent page on setting up SSH keys to work with github, so you can 
 
 https://gist.github.com/developius/c81f021eb5c5916013dc
 
-##Motivation
+## Motivation
 
 The killer features for us that motivated the switch to git are:
 
@@ -21,14 +21,14 @@ The killer features for us that motivated the switch to git are:
 
 We combined the ACL2 System and ACL2 books repositories into one so that we didn't have to worry about keeping different revision numbers in sync (svn externals does nothing to guarantee that revisions stay in sync, and git submodules are a mess).  It also provides the illusion that the system and books combine to provide a coherent and usable whole, which is the community's viewpoint on how this technology should be presented.
 
-#Introductory Links
+# Introductory Links
 
   * Overview of the basic underlying machinery of git (will help you understand why things work the way they do): http://gitolite.com/gcs.html
   * A very pretty intro to git http://rogerdudler.github.io/git-guide/
   * A stackoverflow into: http://stackoverflow.com/questions/315911/git-for-beginners-the-definitive-practical-guide?rq=1
   * A comprehensive cheat sheet: https://sites.google.com/site/conanyuan/git-cheatsheet
 
-#FAQ
+# FAQ
 
   * What should I put as my git "user name?"  What about my git email address?
 
@@ -78,11 +78,11 @@ git config --global user.name "First M Last"
 
   Defthm Consulting LLC maintains a server at http://leeroy.defthm.com.  If you would like read or write access to that build server, please contact David Rager.  It currently checks that ACL2(h) on CCL builds the manual, and that CCL and SBCL build the arithmetic-2 target (on all supported combinations of ACL2).
 
-#For people who commit _a lot_
+# For people who commit _a lot_
 
   * We have a build server that you can use to first make sure that your changes still allow the manual to build.  Then, after the manual is successfully built, your changes will be automatically committed to the repository.  If you are interested in taking advantage of this server, please contact David Rager.
 
 
-#Committing
+# Committing
 
 See :doc topic git-quick-start for information on how to commit to the ACL2 books.
