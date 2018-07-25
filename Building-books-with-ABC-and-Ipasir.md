@@ -38,3 +38,37 @@ libipasir$(SIG).dylib: libipasir$(SIG).a ipasir$(NAME)glue.o
         $(CXX) $(LDFLAGS) -o libipasir$(SIG).dylib -dynamiclib -current_version 4.0 -compatibility_version 4.0 ipasir$(NAME)glue.o $(DIR)/build/release/lib/lib$(NAME).a
 
 The "-dynamiclib" is needed to tell LD to build a shared library in the right format for dylib and the version crud is (I think) required to get dylib to accept the loading of the library on Mac OS.
+
+And Rob points out:
+
+The attached patch/diff file is directly below:
+
+----------------------------------------------------------------------------------------------
+
+26c26,27
+< TARGET=libipasir$(SIG).a
+---
+> TARGET=libipasir$(SIG).so
+> TARGET_A=libipasir$(SIG).a
+32c33,34
+< CXXFLAGS= -g -std=c++11 -Wall -DNDEBUG -O3
+---
+> CXXFLAGS=-std=c++11 -Wall -DNDEBUG -O3 -fPIC
+> export CXXFLAGS
+41c43
+<       rm -f *.o *.a
+---
+>       rm -f *.o *.a *.so; cd glucose-4; make clean
+62,63c64,68
+<       cp $(DIR)/build/release/lib/lib$(NAME).a $(TARGET)
+<       ar r $(TARGET) ipasir$(NAME)glue.o
+---
+>       cp $(DIR)/build/release/lib/lib$(NAME).a $(TARGET_A)
+>       ar r $(TARGET_A) ipasir$(NAME)glue.o
+> 
+> libipasir$(SIG).so: libipasir$(SIG).a ipasir$(NAME)glue.o
+>       $(CXX) $(LDFLAGS) -o libipasir$(SIG).so -shared -Wl,-soname,libipasir$(SIG).so ipasir$(NAME)glue.o $(DIR)/build/release/lib/lib$(NAME).a
+70c75
+<       $(CXX) -g  -std=c++11 $(CXXLAGS) \
+---
+>       $(CXX) -std=c++11 $(CXXFLAGS) \
