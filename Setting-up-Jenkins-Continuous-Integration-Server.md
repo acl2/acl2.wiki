@@ -49,7 +49,7 @@ It contained the following, but I suspect it needs to be changed to reference th
 
 `#!/bin/bash`
 
-`alias startjob='bash'`  
+`export STARTJOB='bash'`  
 `git config --global user.email "ragerdl@gmail.com"`  
 `git config --global user.name "David L. Rager"`  
 
