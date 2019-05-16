@@ -95,3 +95,8 @@ Add the ccl to the path by putting a symlink to it in `/usr/local/bin`
 `sudo mv glucose-syrup-4.1 /usr/local/src`  
 `cd /usr/local/bin`  
 `ln -s /usr/local/src/glucose-syrup-4.1/simp/glucose glucose`  
+
+# Install Z3
+
+Instructions are nicely documented at 
+http://www.cs.utexas.edu/users/moore/acl2/manuals/current/manual/index.html?topic=SMT____Z3-INSTALLATION
