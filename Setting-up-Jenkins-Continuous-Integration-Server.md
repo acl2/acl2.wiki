@@ -1,8 +1,8 @@
 Setup the firewall (for Ubuntu)
 
-sudo ufw allow 22
-sudo ufw enable
-sudo ufw allow 8080/tcp
+sudo ufw allow 22;
+sudo ufw enable;
+sudo ufw allow 8080/tcp;
 
 
 
