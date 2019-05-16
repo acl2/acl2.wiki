@@ -83,3 +83,15 @@ Add the ccl to the path by putting a symlink to it in `/usr/local/bin`
 `cd /usr/local/bin`  
 `sudo ln -s /usr/local/src/ccl/scripts/ccl64 ccl`
 
+# Install Glucose
+
+`sudo apt install g++`  
+`sudo apt install zlib1g-dev`  
+`wget https://www.labri.fr/perso/lsimon/downloads/softwares/glucose-syrup-4.1.tgz` # put it wherever you want  
+`tar xzvf glucose-syrup-4.1.tgz`  
+`cd glucose-syrup-4.1/simp`  
+`make`  
+`cd ../..`  
+`sudo mv glucose-syrup-4.1 /usr/local/src`  
+`cd /usr/local/bin`  
+`ln -s /usr/local/src/glucose-syrup-4.1/simp/glucose glucose`  
