@@ -45,3 +45,13 @@ First time around, I installed a bunch of plugins.  I was still learning.  Unfor
 # Account Info
 
 Jenkins used to use acl2jenkins@gmail.com and github's acl2jenkins account to push changes.  In 2019, I changed it such that it uses acl2buildserver@gmail.com and github's acl2buildserver account to push changes.  It seemed better to generalize the name.
+
+# /var/lib/jenkins/env.sh 
+
+It contained the following, but I suspect it needs to be changed to reference the acl2 build server instead
+
+`#!/bin/bash`
+
+`alias startjob='bash'`
+`git config --global user.email "ragerdl@gmail.com"`
+`git config --global user.name "David L. Rager"`
