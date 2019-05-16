@@ -1,4 +1,4 @@
-Setup the firewall (for Ubuntu)
+# Setup the firewall (for Ubuntu)
 
 sudo ufw allow 22;
 sudo ufw enable;
@@ -23,13 +23,20 @@ sudo ufw status
 
 from https://serverfault.com/questions/238563/can-i-use-ufw-to-setup-a-port-forward
 
-Install Java 8
+# Install Java 8
 
 sudo apt install openjdk-8-jre
 
 
-To install jenkins, follow the Linux, Debian/Ubuntu instructions here:
+# Install jenkins
 
-https://jenkins.io/doc/book/installing/
+Follow the Linux, Debian/Ubuntu instructions at https://jenkins.io/doc/book/installing/
 
-I'm trying out updating it using apt instead of manually downloading the war image.  I think it'll work, because 
+I'm trying out updating Jenkins using apt instead of manually downloading the war image.  I think it'll work, because the instructions directly add and use the jenkins apt repository.
+
+
+# Jenkins plugins
+
+First time around, I installed a bunch of plugins.  I was still learning.  Unfortunately, lots of plugins also meant lots of security vulnerabilities, and lots of manual updating of our Jenkins installation.  This time around, I'm trying to install as few plugins as possible.  Here's what I've installed.  The versions are only included as a way to help determine which plugin I mean, since the plugin namespace is a mess.
+
+"GitHub" v1.29.4
