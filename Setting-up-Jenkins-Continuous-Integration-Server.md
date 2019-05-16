@@ -37,6 +37,7 @@ I'm trying out updating Jenkins using apt instead of manually downloading the wa
 First time around, I installed a bunch of plugins.  I was still learning.  Unfortunately, lots of plugins also meant lots of security vulnerabilities, and lots of manual updating of our Jenkins installation.  This time around, I'm trying to install as few plugins as possible.  Here's what I've installed.  The versions are only included as a way to help determine which plugin I mean, since the plugin namespace is a mess.
 
 "GitHub" v1.29.4
+Ansi Color
 
 
 # Account Info
