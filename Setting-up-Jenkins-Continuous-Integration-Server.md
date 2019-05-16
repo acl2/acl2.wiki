@@ -66,7 +66,8 @@ It's debatable where CCL should be installed.  Since CCL's `ccl.git/scripts/ccl6
 `cd ccl`  
 `tar xf ../linuxx86.tar.gz`  
 
-For good measure, rebuild ccl
+For good measure, rebuild ccl (there have been problems in the past when we don't rebuild the kernel.  Though, those problems may not be a real concern anymore)
+
 `cd /usr/local/src/ccl/lisp-kernel/linuxx8664`  
 `make` # make sure it finishes  
 `cd ../..`  
@@ -77,5 +78,8 @@ For good measure, rebuild ccl
 `(rebuild-ccl :full t)`  
 `(quit)`  
 
+Add the ccl to the path by putting a symlink to it in `/usr/local/bin`
 
+`cd /usr/local/bin`  
+`sudo ln -s /usr/local/src/ccl/scripts/ccl64 ccl`
 
