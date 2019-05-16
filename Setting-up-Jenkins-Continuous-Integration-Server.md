@@ -52,6 +52,6 @@ It contained the following, but I suspect it needs to be changed to reference th
 
 `#!/bin/bash`
 
-`alias startjob='bash'`
-`git config --global user.email "ragerdl@gmail.com"`
-`git config --global user.name "David L. Rager"`
+`alias startjob='bash'`  
+`git config --global user.email "ragerdl@gmail.com"`  
+`git config --global user.name "David L. Rager"`  
