@@ -52,3 +52,7 @@ It contained the following, but I suspect it needs to be changed to reference th
 `alias startjob='bash'`  
 `git config --global user.email "ragerdl@gmail.com"`  
 `git config --global user.name "David L. Rager"`  
+
+# Installing CCL
+
+It's debatable where CCL should be installed.  Since CCL doesn't have a `make install` command, it's really up to us where to put it.  I put it in `/opt/src/ccl`, make it only writable by the `ragerdl` user, make it readable and Xecutable by all, and make a symlink to it from `/usr/local/bin`.  It might be better to put the source code in `/usr/local/src/ccl`, but that would resemble following some sort of Linux standard that uses `make install`, which we're not.  So, I pick another random place (`/opt/src/`) kind of known for containing source code.
