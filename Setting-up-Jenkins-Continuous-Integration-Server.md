@@ -116,3 +116,12 @@ http://www.cs.utexas.edu/users/moore/acl2/manuals/current/manual/index.html?topi
 
 `sudo apt install gcl` # 2.6.12 (the latest version as of 2019) comes with Ubuntu 18.04
 
+# Setup jenkins builds
+
+Mimic the pdf that will hopefully be attached at some point
+
+# Setup Jenkins credentials
+
+I tried using a personal access tokens, but it wanted me to setup the PAT to be used in a section of the Github plugin that talked about adding pre/post-receive hooks and other nonsense that I have no interest in giving jenkins the incentive to perform.  As such, I decided to try just using an ssh key.
+
+I ended up creating an ssh key+pair (on my laptop) for the github user acl2buildserver@gmail.com, and we'll see how that goes.  I only needed to use it in the testing build, and the build that merges "master" commits into the "testing" branch.
