@@ -55,13 +55,27 @@ It contained the following, but I suspect it needs to be changed to reference th
 
 # Installing CCL
 
-It's debatable where CCL should be installed.  Since CCL doesn't have a `make install` command, it's really up to us where to put it.  I put it in `/opt/src/ccl`, make it only writable by the `ragerdl` user, make it readable and Xecutable by all, and make a symlink to it from `/usr/local/bin`.  It might be better to put the source code in `/usr/local/src/ccl`, but that would resemble following some sort of Linux standard that uses `make install`, which we're not.  So, I pick another random place (`/opt/src/`) kind of known for containing source code.
+`sudo apt install make`
+`sudo apt install m4`
+`sudo apt install gcc` # for `as` tool, required to build lisp kernel
 
-`sudo mkdir /opt/src`  
-`sudo chown ragerdl /opt/src`  
-`sudo chgrp ragerdl /opt/src`
-`cd /opt/src`  
+It's debatable where CCL should be installed.  Since CCL's `ccl.git/scripts/ccl64` file expects it to be installed into `/usr/local/src/ccl`, I put it there.  Ideally you want to clone it into your home directory, so that it has all of "your" permissions, and then just `mv` the ccl directory to `/usr/local/src`.  This way, when you rebuild ccl, you have permissions to do so.
+
 `git clone https://github.com/Clozure/ccl.git ccl`  
 `curl -L -O https://github.com/Clozure/ccl/releases/download/v1.12-dev.5/linuxx86.tar.gz`  
 `cd ccl`  
 `tar xf ../linuxx86.tar.gz`  
+
+For good measure, rebuild ccl
+`cd /usr/local/src/ccl/lisp-kernel/linuxx8664`  
+`make` # make sure it finishes  
+`cd ../..`  
+`./scripts/ccl64`  
+`(rebuild-ccl :full t)`  
+`(quit)`  
+`./scripts/ccl64`  
+`(rebuild-ccl :full t)`  
+`(quit)`  
+
+
+
