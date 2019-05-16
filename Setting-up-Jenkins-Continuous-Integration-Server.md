@@ -56,3 +56,12 @@ It contained the following, but I suspect it needs to be changed to reference th
 # Installing CCL
 
 It's debatable where CCL should be installed.  Since CCL doesn't have a `make install` command, it's really up to us where to put it.  I put it in `/opt/src/ccl`, make it only writable by the `ragerdl` user, make it readable and Xecutable by all, and make a symlink to it from `/usr/local/bin`.  It might be better to put the source code in `/usr/local/src/ccl`, but that would resemble following some sort of Linux standard that uses `make install`, which we're not.  So, I pick another random place (`/opt/src/`) kind of known for containing source code.
+
+`sudo mkdir /opt/src`  
+`sudo chown ragerdl /opt/src`  
+`sudo chgrp ragerdl /opt/src`
+`cd /opt/src`  
+`git clone https://github.com/Clozure/ccl.git ccl`  
+`curl -L -O https://github.com/Clozure/ccl/releases/download/v1.12-dev.5/linuxx86.tar.gz`  
+`cd ccl`  
+`tar xf ../linuxx86.tar.gz`  
