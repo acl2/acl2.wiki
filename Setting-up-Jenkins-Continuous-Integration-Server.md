@@ -118,6 +118,7 @@ Making ACL2 work with SBCL requires some manual intervention.  We use the versio
 `git clone git://git.code.sf.net/p/sbcl/sbcl`  
 `cd sbcl`  
 `sh make.sh --with-sb-thread --without-immobile-space --without-immobile-code --without-compact-instance-header`  
+`sudo apt remove sbcl`
 `sudo sh install.sh`  
 
 # Install GCL
