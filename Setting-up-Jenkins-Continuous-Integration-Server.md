@@ -8,10 +8,10 @@ sudo ufw allow 8080/tcp
 
 There are no ufw commands for setting up the port forwards, so it must be done via configuraton files. Add the lines below to /etc/ufw/before.rules, before the filter section, right at the top of the file:
 
-`*nat`
-`:PREROUTING ACCEPT [0:0]`
-`-A PREROUTING -p tcp --dport 80 -j REDIRECT --to-port 8080`
-`COMMIT`
+> *nat
+> :PREROUTING ACCEPT [0:0]
+> -A PREROUTING -p tcp --dport 80 -j REDIRECT --to-port 8080
+> COMMIT
 
 Then restart and enable ufw to start on boot:
 sudo ufw enable
