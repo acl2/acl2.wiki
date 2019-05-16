@@ -111,11 +111,28 @@ http://www.cs.utexas.edu/users/moore/acl2/manuals/current/manual/index.html?topi
 
 # Install SBCL
 
-`sudo apt install sbcl` # should be good enough  
+Making ACL2 work with SBCL requires some manual intervention.  We use the version of SBCL that comes with ubuntu to bootstrap building the source code downloaded from sourceforge.
+
+`sudo apt install sbcl`  
+`cd ~/src`  
+`git clone git://git.code.sf.net/p/sbcl/sbcl`  
+`cd sbcl`  
+`sh make.sh --with-sb-thread --without-immobile-space --without-immobile-code --without-compact-instance-header`  
+`sudo sh install.sh`  
 
 # Install GCL
 
-`sudo apt install gcl` # 2.6.12 (the latest version as of 2019) comes with Ubuntu 18.04
+The following should have worked, but even though it is verion 2.6.12, the compiled GCL isn't ansi-compliant by default: `sudo apt install gcl`
+
+Instead I had to do:
+
+`git clone git://git.sv.gnu.org/gcl.git`  
+`cd gcl/gcl`  
+`git checkout Version_2_6_13pre`  
+`./configure --enable-ansi && make`  
+`make install` # by default installs to `/usr/local`  
+
+
 
 # Setup jenkins builds
 
