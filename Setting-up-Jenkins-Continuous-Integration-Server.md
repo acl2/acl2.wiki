@@ -108,3 +108,11 @@ http://www.cs.utexas.edu/users/moore/acl2/manuals/current/manual/index.html?topi
 `cd /usr/local/bin`  
 `sudo ln -s /usr/local/src/z3-4.8.4.d6df51951f4c-x64-ubuntu-16.04/bin/z3`  
 
+# Install SBCL
+
+`sudo apt install sbcl` # should be good enough  
+
+# Install GCL
+
+`sudo apt install gcl` # 2.6.12 (the latest version as of 2019) comes with Ubuntu 18.04
+
