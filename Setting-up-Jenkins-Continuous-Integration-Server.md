@@ -100,3 +100,11 @@ Add the ccl to the path by putting a symlink to it in `/usr/local/bin`
 
 Instructions are nicely documented at 
 http://www.cs.utexas.edu/users/moore/acl2/manuals/current/manual/index.html?topic=SMT____Z3-INSTALLATION
+
+`sudo apt install unzip`  
+`cd ~/src/` # pick a place to unzip it  
+`wget https://github.com/Z3Prover/z3/releases/download/z3-4.8.4/z3-4.8.4.d6df51951f4c-x64-ubuntu-16.04.zip`  
+`sudo mv z3-4.8.4.d6df51951f4c-x64-ubuntu-16.04 /usr/local/src`  
+`cd /usr/local/bin`  
+`sudo ln -s /usr/local/src/z3-4.8.4.d6df51951f4c-x64-ubuntu-16.04/bin/z3`  
+
