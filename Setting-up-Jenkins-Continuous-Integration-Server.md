@@ -124,4 +124,5 @@ Mimic the pdf that will hopefully be attached at some point
 
 I tried using a personal access tokens, but it wanted me to setup the PAT to be used in a section of the Github plugin that talked about adding pre/post-receive hooks and other nonsense that I have no interest in giving jenkins the incentive to perform.  As such, I decided to try just using an ssh key.
 
-I ended up creating an ssh key+pair (on my laptop) for the github user acl2buildserver@gmail.com, and we'll see how that goes.  I only needed to use it in the testing build, and the build that merges "master" commits into the "testing" branch.
+I ended up creating an ssh key+pair (on my laptop) for the github user acl2buildserver@gmail.com.  The git repo needed an `ssh://` in front of its name.  I only needed to use the credential in the testing build, and the build that merges "master" commits into the "testing" branch.
+
