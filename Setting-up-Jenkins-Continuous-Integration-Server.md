@@ -44,6 +44,10 @@ Ansi Color
 
 Jenkins used to use acl2jenkins@gmail.com and github's acl2jenkins account to push changes.  In 2019, I changed it such that it uses acl2buildserver@gmail.com and github's acl2buildserver account to push changes.  It seemed better to generalize the name.
 
+# Kestrel SMTP server
+
+mail.kestrel.edu, port 2525
+
 # /var/lib/jenkins/env.sh 
 
 It contained the following, but I suspect it needs to be changed to reference the acl2 build server instead
