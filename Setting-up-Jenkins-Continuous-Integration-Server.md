@@ -1,3 +1,21 @@
+# Setup Google Compute Engine Instance
+
+1. Make a disk based off a LTS Ubuntu image
+1. Create or re-use a static ip 
+
+https://console.cloud.google.com/networking/addresses/list?project=defthm-acl2
+
+1. Hook it up to an instance template
+
+The GUI console doesn't let us assigned a static IP to a preemptive instance, so we have to use the GCloud command line tool, documented at https://cloud.google.com/sdk/gcloud/reference/compute/instance-templates/create#--image
+
+`gcloud compute instance-templates create my-gcloud-instance-template --machine-type=n1-highmem-8 --network-interface=address=104.154.94.144 --preemptible --region=us-central1-c --disk=name=jenkins2019,boot=yes,auto-delete=no --tags=http-server,https-server`
+
+1. Make a managed instance group that keeps that template at one
+
+
+
+
 # Setup the firewall (for Ubuntu)
 
 `sudo ufw allow 22;`  
