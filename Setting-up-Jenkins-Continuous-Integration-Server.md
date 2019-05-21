@@ -143,6 +143,15 @@ Making ACL2 work with SBCL requires some manual intervention.  We use the versio
 `sudo apt remove sbcl`
 `sudo sh install.sh`  
 
+I then had to create a wrapper for SBCL to call the sbcl core with a particular flag.  The wrapper contained
+
+`#!/bin/sh`  
+`<sbcl-dir-path>/src/runtime/sbcl --core <sbcl-dir-path>/output/sbcl.core --dynamic-space-size 2000 "$@"`  
+
+To do that, I moved `sbcl` to `sbcl-exe`, and then created the wrapper.  The wrapper will probably need to be re-created any time that sbcl is upgraded and `install.sh` is called.
+
+Also see http://www.cs.utexas.edu/users/moore/acl2/v8-2/HTML/installation/requirements.html#Obtaining-SBCL
+
 # Install GCL
 
 The following should have worked, but even though it is verion 2.6.12, the compiled GCL isn't ansi-compliant by default: `sudo apt install gcl`
