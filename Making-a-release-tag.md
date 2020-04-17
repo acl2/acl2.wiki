@@ -1,3 +1,19 @@
+Here is how Rager created a tag for 8.3:
+
+    cd <any acl2 clone>
+    git checkout 4f18d3bb3fd89b45f1789f4f13c39f4db2551c28
+    git tag -a 8.3 -m "ACL2 Version 8.3 release tag"
+
+Check my work
+
+    git tag
+
+Push result
+
+    git push origin 8.3
+
+
+
 Here is how Rager created a tag for v7.2:
 
     cd <clean acl2 clone>
