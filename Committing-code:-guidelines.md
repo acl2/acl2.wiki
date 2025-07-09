@@ -23,7 +23,7 @@ It is very important that no files are falsely claimed to be in the public domai
 People on the various ACL2 mailing lists may be willing to provide offline advice on how to convince legal departments that contributing to the ACL2 community is a good value proposition.
 
 
-#Integration of Version Control and Issue-tracking
+# Integration of Version Control and Issue-tracking
 
 There are commit-log commands to:
 
