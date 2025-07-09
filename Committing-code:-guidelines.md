@@ -1,4 +1,4 @@
-#Suggested guidelines to observe when committing code.
+# Suggested guidelines to observe when committing code.
 
   * Document what you have changed when you commit with a good commit message.
   * Avoid breaking the build, by certifying the books (ideally including the workshop books).
@@ -11,12 +11,12 @@
   * Comment all non-trivial changes with your name.
   * Document your submission
 
-##Documenting the Submission
+## Documenting the Submission
 
   * We highly recommend that you document your library using the XDOC system.  See :DOC topic "xdoc" in the manual.
   * Include your documentation into the manual by including your top-level (or documentation) book from `books/doc/top.lisp`. 
 
-#Licensing
+# Licensing
 
 It is very important that no files are falsely claimed to be in the public domain or released under a particular license when the copyright holder has not granted such release.  If it is too tricky to contribute and coordinate with the appropriate lawyers to obtain an official release, please make sure that you *do not* place a false license on the code.  Companies that use such falsely-licensed code may be liable for patent-infringement and other IP-related claims.  So, please don't mislead the community by placing an unapproved license.  No license is better than a misleading license.
 
