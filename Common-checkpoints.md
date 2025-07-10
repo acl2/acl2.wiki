@@ -1,4 +1,4 @@
-#Some common checkpoints and what they mean
+# Some common checkpoints and what they mean
 
 
   * `(implies (not (consp x)) (not x))`
