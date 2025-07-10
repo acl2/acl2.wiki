@@ -2,7 +2,7 @@ One way to keep book relocations from breaking things (especially outside the re
 
 An additional convention I'd propose we adopt is the inclusion of a line marking the replacement book as a stub, i.e.:
 
-```
+```lisp
 (in-package "ACL2")
 ;; The following line marks this book as a relocation stub:
 ;; cert_param: (reloc_stub)

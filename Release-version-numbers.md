@@ -1,11 +1,11 @@
-#Introduction
+# Introduction
 
 Version numbers for the Books Repository that correspond with each
 release of ACL2.  The numbers currently correspond ot commits in the
 googlecode acl2-books repository.  They will correspond to tags or hashes in
 the github repository, starting with ACL2 version 7.0.
 
-#Details
+# Details
 
 Version 6.5 of ACL2 corresponds to r2915 (in the 6.5/ branch)
 
@@ -33,7 +33,7 @@ Version 4.0 of ACL2 corresponds to svn revision r544.
 
 Some older versions are discussed below.
 
-##3.6.1
+## 3.6.1
 
 The following alphabetical list of books and directories describes
 additions to ACL2 Version 3.6.1 (made after the release of ACL2 Version
@@ -41,7 +41,7 @@ additions to ACL2 Version 3.6.1 (made after the release of ACL2 Version
 log entries (follow the [[Source]] link) starting with revision
 329 up through revision 350.
 
-##List of Books
+## List of Books
 
 books/clause-processors/nvalues-thms.lisp:
    Clause-processor that can help prove theorems saying that
@@ -51,7 +51,7 @@ books/tools/defevaluator-fast.lisp:
    Provides a macro much like defevaluator, but much faster
    when the number of functions to be recognized is large
 
-##3.6
+## 3.6
 
 The following alphabetical list of books and directories describes
 additions to ACL2 Version 3.6 (made after the release of ACL2 Version
@@ -59,7 +59,7 @@ additions to ACL2 Version 3.6 (made after the release of ACL2 Version
 log entries (follow the [[Source]] link) starting with revision r286 up
 through revision r329.
 
-###List of Books
+### List of Books
 
 critpath.pl:
    Part of an experimental build system that is not yet intended, for
@@ -95,7 +95,7 @@ tools/with-quoted-forms.lisp:
 unicode/two-nats-measure.lisp:
    Lexicographic order measure for pairs of natural numbers
 
-##3.5
+## 3.5
 
 The following alphabetical list of books and directories describes
 changes since the release of ACL2 Version 3.4, before the release
@@ -105,7 +105,7 @@ Other changes to Version 3.5 since Version 3.4: (1) Files that are not to be
 certified and had .lisp suffixes now generally have .lsp suffixes; and
 (2) Many cert.lsp and certify.lsp files have been removed.
 
-###List of Books
+### List of Books
 
 add-ons/hash-stobjs.lisp:
    Experimental book which allows stobjs to contain hash table members.

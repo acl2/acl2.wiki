@@ -1,11 +1,11 @@
 Some FAQ's about VL and hardware verification in ACL2
 
-##Introduction
+## Introduction
 
 Some FAQ's from using VL (see :xdoc topic "Vl").  General "authored" by people new to VL.  Anyone should feel free to expand this list, and the VL maintainer(s) will consider bringing these notes into the official documentation as appropriate.
 
 
-##Questions
+## Questions
 
 Questions
 
@@ -13,7 +13,7 @@ Questions
 
   At some point GL was configured to use the wrong definition for unsigned-byte-p.  Add the following:
 
-```
+```lisp
 (table acl2::structural-decomp-defs 'unsigned-byte-p 'unsigned-byte-p)
 ```
 
@@ -30,7 +30,7 @@ Questions
 
   There are three key observations to answering this question: (1) use with-local-state so you can call stv-debug, (2) get out of the context of a defthm so that you actually get *the-live-state* for with-local-state, and (3) use top-level so you can actually run the call of with-local-state.  E.g.:
 
-```
+```lisp
 (top-level
  (b* ((circuit1-input1 3) ; relevant
       (circuit1-input2 4) ; relevant

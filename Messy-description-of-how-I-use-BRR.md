@@ -1,10 +1,10 @@
-##Introduction
+## Introduction
 
 I've spent a fair amount of time chasing down reasons that hypotheses aren't being relieved, and I think this is a decent place to share what I've found.  Perhaps these findings will help others, result in an improvement to ACL2, etc.  This is a mess, so I don't really expect anyone to read it unless they're stuck on debugging the use of a rewrite rule, but here it is anyway.
 
 Feedback very welcome, of course, as maybe this is a horrible approach.
 
-##How do I go about seeing why a rewrite rule won't fire? 
+## How do I go about seeing why a rewrite rule won't fire? 
 
 (1) Let's assume I can get the rule to "match".  If I can't then the rhs of my rule doesn't match.  I used :pr of the rule I wanted and manually performed substitution.  Various things like untranslation have gotten in my way, but at this point, I can get rules to match reliably.
 

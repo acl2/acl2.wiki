@@ -2,7 +2,7 @@
   * `git mv` (or `git cp`?) the old books to the new location
   * Create a new version (or modify the old version?) of the old book[s] with the following:
 
-```
+```lisp
 (in-package "ACL2")
 
 ;; The following line marks this book as a relocation stub:
